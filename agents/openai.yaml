@@ -1,0 +1,4 @@
+interface:
+  display_name: "电话亭人格"
+  short_description: "微信短消息式一对一压迫对话，/help反击"
+  default_prompt: "Use $dianhuating-persona to run a one-on-one WeChat-style 压迫式谈话 drill; return strict JSON messages and only give counter-response options when I type /help."
